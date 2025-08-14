@@ -310,7 +310,6 @@ client.on('messageCreate', async message => {
 
   // --- COMANDO: !help ---
   if (cmd === 'help') {
-  console.log(`[DEBUG] Comando !help ricevuto da ${message.author.tag}`);
     return message.channel.send(`
 >>> 📜 **CENTRO COMANDI**:
 \`!creawallet <pg>\` – Crea un wallet per PG
@@ -428,5 +427,5 @@ try {
   // file inesistente, inizia con dati vuoti
 }
 
-client.login('MTQwNDkyNzI2MDY2NTk3MDcwOA.GHsm-I.P7TgfoQ5Dl-aeOXnMJyAxA3xhklWGM1Pncb0c4');
+client.login(process.env.TOKEN);
 
