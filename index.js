@@ -427,5 +427,5 @@ try {
   // file inesistente, inizia con dati vuoti
 }
 
-client.login(process.env.TOKEN);
+client.login('MTQwNDkyNzI2MDY2NTk3MDcwOA.GHsm-I.P7TgfoQ5Dl-aeOXnMJyAxA3xhklWGM1Pncb0c4');
 
